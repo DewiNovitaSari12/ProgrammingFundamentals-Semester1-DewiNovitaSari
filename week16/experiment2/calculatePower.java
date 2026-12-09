@@ -1,9 +1,11 @@
 static int calculatepower(int x,int y){
     if (y==0){
+        System.out.println("1\n");
         return 1;
     }  
     else{
-        return (x * calculatepower(x, y -1));
+        System.out.print(x + " * ");
+        return(x * calculatepower(x, y -1));
     }
 }
 
