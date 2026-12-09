@@ -1,0 +1,2 @@
+Trial_ID,Body_kg,Load_kg,Total_Mass_kg,Force_N,Accel_mps2,Brake_mps2,Vmax_mps,Tile_m,DeltaT_s,Path_Type,Corner_Count,Tiles,Total_Distance_m,Analytical_Time_s,Simulated_Time_s,Error_Sim_vs_Analytical_pct,Waypoint_Sequence
+1,56.0,0.0,56.0,110.00,1.9643,1.9643,1.500,0.600,0.0500,Custom,11,43,25.800,26.1888,26.6500,1.7610,"(12,5) > (12,6) > (13,6) > (13,9) > (15,9) > (15,12) > (12,12) > (12,24) > (8,24) > (8,29) > (9,29) > (9,34) > (12,34)"
