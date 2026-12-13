@@ -4,8 +4,7 @@ import java.util.Scanner;
 public class Employee08 {
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        Scanner scl = new Scanner(System.in);
+            Scanner sc = new Scanner(System.in);
         System.out.print("Input Number of employees: ");
         int numberOfEmployees = sc.nextInt();
 
@@ -14,7 +13,7 @@ public class Employee08 {
 
         for (int e = 0; e<numberOfEmployees; e++) {
             System.out.print("\nName of employee " + (e + 1) + ": ");
-            String name = scl.nextLine();
+            String name = sc.nextLine();
             int totalHours = 0;
             for (int d = 0; d < 5; d++) {
                 System.out.print("  Working hours for day " + (d + 1) + ": ");
@@ -30,7 +29,7 @@ public class Employee08 {
                 hours[e][d] = h;
                 totalHours = totalHours+h;
                 dayTotal[d] = dayTotal[d]+h;
-    
+                    sc.close();
             }
             int max = findMaxHours(hours[e]);
             String status = determineOvertimeStatus(totalHours);
@@ -72,6 +71,5 @@ public class Employee08 {
         } else {
             return status = "NO OVERTIME";
         }
-        
     }
 }

@@ -1,4 +1,4 @@
-package week15.meeting15;
+package week15.week15practice;
 import java.util.Scanner;
 
 public class StudentGrades08 {

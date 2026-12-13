@@ -1,4 +1,4 @@
-package week15.meeting15;
+package week15.meeting15teory;
 import java.util.Scanner;
 
 public class WorkingHours08 {

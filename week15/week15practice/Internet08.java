@@ -21,6 +21,8 @@ package week15.week15practice;
             System.out.println("Average speed (Mbps)  : " + averageSpeed);
             String status = determineStatus(averageSpeed);
             System.out.println("Status                : " + status);
+
+            sc.close();
       } 
    //Calculate the average speed from the successful tests only (if all tests fail, the average is considered 0)
   public static double calculateAverage(double[] testResults, int failedCount) { 
