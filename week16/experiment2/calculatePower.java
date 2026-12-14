@@ -1,25 +1,47 @@
-static int calculatepower(int x,int y){
-    if (y==0){
-        System.out.println("1\n");
-        return 1;
-    }  
-    else{
-        System.out.print(x + " * ");
-        return(x * calculatepower(x, y -1));
+package week16.experiment2;
+
+import java.util.Scanner;
+
+public class calculatePower {
+    static int calculatePower(int x, int y) {
+        if (y == 0) {               // Base Case
+            return (1);
+        } else {                    // Recursion Call
+            return (x * calculatePower(x, y - 1));
+        }
+    }
+
+    // Question 3: builds the series, for example 2x2x2x2x2x1
+    static String powerSeries(int x, int y) {
+        if (y == 0) {
+            return "1";
+        } else {
+            return x + "x" + powerSeries(x, y - 1);
+        }
+    }
+
+    // Question 4: the same calculation with a loop
+    static int calculatePowerIterative(int x, int y) {
+        int result = 1;
+        for (int i = 1; i <= y; i++) {
+            result = result * x;
+        }
+        return result;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int number, exponent;
+
+        System.out.print("Number to calculate: ");
+        number = sc.nextInt();
+        System.out.print("Exponent: ");
+        exponent = sc.nextInt();
+
+        System.out.println(calculatePower(number, exponent));
+        System.out.println(powerSeries(number, exponent) + " = " + calculatePower(number, exponent));
+        System.out.println("Recursive: " + calculatePower(number, exponent));
+        System.out.println("Iterative: " + calculatePowerIterative(number, exponent));
+        sc.close();
     }
 }
-
-
-public static void main (String[]args){
-    Scanner sc = new Scanner(System.in);
-    System.out.print("Number to calculate: ");
-    int number = sc.nextInt();
-    System.out.print("Exponent: ");
-    int exponent = sc.nextInt();
-    System.out.println("Result: " + calculatepower(number, exponent));
-
-   
-}
-
-        
-
